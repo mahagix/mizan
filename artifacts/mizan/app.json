@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "MIZAN",
+    "slug": "mizan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "mizan",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "MIZAN bruger Face ID til at låse appen, så dine private data er beskyttet.",
+        "NSPhotoLibraryUsageDescription": "MIZAN bruger dine billeder, når du tilføjer dem til dagbogen.",
+        "CFBundleDevelopmentRegion": "da",
+        "CFBundleLocalizations": [
+          "da"
+        ]
+      }
+    },
+    "android": {},
+    "web": {
+      "favicon": "./assets/images/icon.png",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#455A49"
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "MIZAN bruger Face ID til at låse appen, så dine private data er beskyttet."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "MIZAN bruger dine billeder, når du tilføjer dem til dagbogen.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
